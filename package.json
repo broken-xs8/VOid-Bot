@@ -1,0 +1,14 @@
+
+{
+  "name": "void-bot",
+  "version": "1.0.0",
+  "description": "VOid WhatsApp Group Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "baileys": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
